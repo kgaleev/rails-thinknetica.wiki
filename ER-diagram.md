@@ -1,2 +1,2 @@
 
-![Testguru_short](https://github.com/user-attachments/assets/570b5910-87ac-4ea0-ac59-4c081301c2e8)
+![Testguru_short](https://github.com/user-attachments/assets/a12157c8-8913-4e1a-aac9-e84dc5939af1)
